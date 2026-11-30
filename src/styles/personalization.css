@@ -892,6 +892,20 @@
 :root[data-theme="dark"] .welcome-banner p {
   color: #b6c8b7;
 }
+:root[data-theme="dark"] .library-banner {
+  background: var(--p-accent-soft);
+  border-color: var(--p-border);
+  color: var(--p-accent);
+}
+:root[data-theme="dark"] .library-banner h2 {
+  color: var(--p-text);
+}
+:root[data-theme="dark"] .library-banner p {
+  color: var(--p-muted);
+}
+:root[data-theme="dark"] .library-banner .eyebrow {
+  color: var(--p-accent);
+}
 :root[data-theme="dark"] .light-button {
   background: #dce7c9;
   color: #355334;
